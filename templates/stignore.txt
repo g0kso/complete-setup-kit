@@ -1,0 +1,26 @@
+// Syncthing ignore list. Copy to the root of the synced folder as ".stignore".
+// This file itself is not synced; set it up on each machine.
+// If your machine names are not PC-A / PC-B, change the last two lines.
+
+// secrets
+.env
+.env.*
+*.pem
+*.key
+auth.json
+.credentials.json
+
+// code repo and anything that can be rebuilt
+.git
+node_modules
+.venv
+__pycache__
+
+// lock and temporary files belong to one machine
+heavy-lock
+*.tmp
+~*
+
+// these two are synced as separate folders
+/outgoing-PC-A
+/outgoing-PC-B
